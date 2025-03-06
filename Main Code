@@ -1,0 +1,107 @@
+import time
+import json
+from datetime import datetime
+import requests
+from github import Github
+from requests.adapters import HTTPAdapter
+from requests.packages.urllib3.util.retry import Retry
+
+# Constants
+SENSOR_IDS = ["143764", "143758", "143748", "143756", "178465"]  # Add multiple sensor IDs here
+URL_TEMPLATE = "https://api.purpleair.com/v1/sensors/{}"  # API URL template
+API_KEY = "xxxxxxxxxxx"  # Replace with your PurpleAir API key
+GITHUB_TOKEN = "xxxxxxxx"  # Replace with your GitHub Token
+REPO_NAME = "Meshack-Kinyua/CESRIC-PurpleAir"  # Replace with your GitHub username/repo
+BRANCH = "main"  # Branch to update files
+
+# Configure retry strategy for API requests
+retry_strategy = Retry(
+    total=3,  # Retries on failure
+    backoff_factor=2,  # Exponential backoff (2s, 4s, 8s)
+    status_forcelist=[429, 500, 502, 503, 504],  # Retry on these HTTP errors
+)
+adapter = HTTPAdapter(max_retries=retry_strategy)
+
+# Create a session with retries enabled
+session = requests.Session()
+session.mount("https://", adapter)
+
+# Disable proxy settings (bypass corporate restrictions)
+proxies = {"http": None, "https": None}
+
+def fetch_sensor_data(sensor_id):
+    """Fetch sensor data from PurpleAir API with retry logic"""
+    url = URL_TEMPLATE.format(sensor_id)  # Construct URL dynamically
+    headers = {
+        "X-API-Key": API_KEY,
+        "Content-Type": "application/json"
+    }
+    
+    try:
+        response = session.get(url, headers=headers, timeout=10, proxies=proxies)
+        response.raise_for_status()  # Raise exception for HTTP errors
+
+        data = response.json()
+        sensor_data = data.get('sensor', {})
+
+        # Extract relevant fields, handling missing values
+        new_data = {
+            "sensor_id": sensor_id,
+            "pm2.5": sensor_data.get('pm2.5', 0),
+            "temperature": sensor_data.get('temperature', 0),
+            "humidity": sensor_data.get('humidity', 0),
+            "timestamp": datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+        }
+
+        print(f"Fetched data for sensor {sensor_id}: {new_data}")
+        return new_data
+        
+    except requests.exceptions.RequestException as e:
+        print(f"Error fetching data for sensor {sensor_id}: {e}")
+        return None
+
+def update_github(sensor_id, new_data):
+    """Update the historical data file on GitHub for a specific sensor"""
+    try:
+        g = Github(GITHUB_TOKEN)
+        repo = g.get_repo(REPO_NAME)
+        file_path = f"sensor_data/{sensor_id}.json"
+
+        try:
+            file = repo.get_contents(file_path, ref=BRANCH)
+            historical_data = json.loads(file.decoded_content.decode('utf-8'))
+            historical_data.append(new_data)  # Append new data entry
+            content = json.dumps(historical_data, indent=4)
+            
+            repo.update_file(file.path, f"Updating data for sensor {sensor_id}", content, file.sha, branch=BRANCH)
+            print(f"Updated {file_path} with new data.")
+
+        except Exception as e:
+            if "404" in str(e).lower():  # Check for '404' error
+                historical_data = [new_data]  # Start new file with first entry
+                content = json.dumps(historical_data, indent=4)
+                
+                repo.create_file(file_path, f"Initial commit for sensor {sensor_id}", content, branch=BRANCH)
+                print(f"Created {file_path} with initial data.")
+            else:
+                print(f"Unexpected error accessing {file_path}: {e}")
+
+    except Exception as e:
+        print(f"Error updating GitHub: {e}")
+
+def main():
+    """Main loop to fetch data for multiple sensors and update GitHub"""
+    while True:
+        for sensor_id in SENSOR_IDS:
+            new_data = fetch_sensor_data(sensor_id)
+            if new_data:
+                update_github(sensor_id, new_data)
+            else:
+                print(f"No data received for sensor {sensor_id}")
+
+        print("Waiting for the next update...")
+        time.sleep(3600)  # Fetch data every hour
+
+if __name__ == "__main__":
+    main()
+  
