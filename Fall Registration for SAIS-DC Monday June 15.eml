@@ -1,0 +1,531 @@
+Received: from LV3PR01MB8533.prod.exchangelabs.com (2603:10b6:408:199::10) by
+ LV5PR01MB994170.prod.exchangelabs.com with HTTPS; Thu, 4 Jun 2026 16:44:39
+ +0000
+Received: from LV5PR01MB994170.prod.exchangelabs.com (2603:10b6:408:363::24)
+ by LV3PR01MB8533.prod.exchangelabs.com (2603:10b6:408:199::10) with Microsoft
+ SMTP Server (version=TLS1_2, cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id
+ 15.21.92.8; Thu, 4 Jun 2026 16:44:37 +0000
+Received: from LV5PR01MB994170.prod.exchangelabs.com
+ ([fe80::8893:8f03:b926:8fb4]) by LV5PR01MB994170.prod.exchangelabs.com
+ ([fe80::8893:8f03:b926:8fb4%6]) with mapi id 15.21.0092.007; Thu, 4 Jun 2026
+ 16:44:36 +0000
+From: Jon Youngs <jyoungs1@jhu.edu>
+To: Jon Youngs <jyoungs1@jhu.edu>
+Subject: Fall Registration for SAIS-DC Monday June 15
+Thread-Topic: Fall Registration for SAIS-DC Monday June 15
+Thread-Index: AdzzlTP+yWBlI3R9SpCFoZvSg5nn4QAACMxQACr/40A=
+Date: Thu, 4 Jun 2026 16:44:36 +0000
+Message-ID:
+ <LV5PR01MB994170286B6191809923448D1595102@LV5PR01MB994170.prod.exchangelabs.com>
+References:
+ <DM8PR01MB6950AB769BCA1E43610ACB4FDC132@DM8PR01MB6950.prod.exchangelabs.com>
+ <DM8PR01MB6950934B1ACF4393DCDDB510DC132@DM8PR01MB6950.prod.exchangelabs.com>
+In-Reply-To:
+ <DM8PR01MB6950934B1ACF4393DCDDB510DC132@DM8PR01MB6950.prod.exchangelabs.com>
+Accept-Language: en-US
+Content-Language: en-US
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: LV5PR01MB994170.prod.exchangelabs.com
+X-MS-Has-Attach:
+X-MS-Exchange-Organization-Network-Message-Id:
+ 252906bb-9023-4454-eaa8-08dec2589029
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+authentication-results: dkim=none (message not signed)
+ header.d=none;dmarc=none action=none header.from=jhu.edu;
+x-ms-exchange-organization-originalclientipaddress: 162.129.250.57
+x-ms-exchange-organization-originalserveripaddress: 2603:10b6:408:363::24
+x-ms-publictraffictype: Email
+x-ms-office365-filtering-correlation-id: 252906bb-9023-4454-eaa8-08dec2589029
+x-ms-traffictypediagnostic:
+ LV5PR01MB994170:EE_|LV3PR01MB8533:EE_|LV5PR01MB994170:EE_
+x-forefront-antispam-report:
+ CIP:255.255.255.255;CTRY:;LANG:en;SCL:1;SRV:;IPV:NLI;SFV:NSPM;H:LV5PR01MB994170.prod.exchangelabs.com;PTR:;CAT:NONE;SFS:(13230040)(366016)(4143699003)(11063799006)(56012099006)(22082099003)(18002099003)(55112099003)(8096899003)(41050700001);DIR:INT;
+x-microsoft-antispam:
+ BCL:0;ARA:13230040|366016|4143699003|11063799006|56012099006|22082099003|18002099003|55112099003|8096899003|41050700001;
+x-ms-exchange-crosstenant-network-message-id:
+ 252906bb-9023-4454-eaa8-08dec2589029
+x-ms-exchange-crosstenant-originalarrivaltime: 04 Jun 2026 16:44:36.4224 (UTC)
+x-ms-exchange-crosstenant-fromentityheader: Hosted
+x-ms-exchange-crosstenant-id: 9fa4f438-b1e6-473b-803f-86f8aedf0dec
+x-ms-exchange-crosstenant-mailboxtype: HOSTED
+x-ms-exchange-crosstenant-userprincipalname:
+ OPAGN2Z+abJV3gjzWeF5nXGfIx5QxFThK79rxiFUG4xAeg8Zf1YEvPpM+L6yWfp5
+x-ms-exchange-transport-crosstenantheadersstamped: LV3PR01MB8533
+x-ms-exchange-transport-endtoendlatency: 00:00:02.7505181
+x-ms-exchange-processed-by-bccfoldering: 15.21.0092.005
+x-ms-exchange-atpmessageproperties: SA|SL
+x-ms-exchange-crosstenant-authsource: LV5PR01MB994170.prod.exchangelabs.com
+x-ms-exchange-crosstenant-authas: Internal
+X-Microsoft-Antispam-Mailbox-Delivery:
+ ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(425001)(930201)(20251009189)(140003)(1420198);
+X-Microsoft-Antispam-Message-Info:
+ SMdKDsVV0ojoVo9Yglswf1AwtM60+yYcrCa4DYBUYww8Xv7Wi/inaZDFwxdw4zhjY+r7k4QF0o1NuqCDEgvZFsOZJYjBtdX8f2L+qYbygkxS5c5ZikpRFs+/zsBLjDuVERQhYbmUoeh3r+kXP6+lxN5IE+UhMu4KGfFcc+doVIEuybeAjMhOZkWvjw/I0gYfjinJ5LTCG9P9PxVqvHjc+DyejMXuzCdqblP71meHNUlGL6vGx6v/esD9WF4ekxhA4ph9HbcrnEd5pjOazyIex8BiroSA3x7eLhqyGm/657dMUMzeWL/DeadIAz7ly66xuxR/2yqRepbvbZGUSmqY8fDkVGACgEPt7wGtMoRgTtE4rW+/kVOPwiM1it/hAPQ3C04L1y+ruFIkxN5W85opTkTAcDLM7ZFxyi8bbXLFhZjzkGuPvo8LufvvibL3/45I4bOSbLr3bnHg6/SXHYoW39Ppr8+5ywA6NlAKfKWBNgdEVB1F7c4lDJbSuF9yAxYlwlr7VLA+vY7WdlCSj5hs+NeRnrwtcpkMGY7xGAILCNPIg8snmFuv1y9R2WIZ+I/D73zgePd508W19oba8q4qkRG18U1szldvgojFnddgncz8Qy3ZMeIijZa2jlSuQM3JVSVmvSuTMwKon4GofcEPH0YwYtWFy1TCvzHILbWuZTyPgYirek1sb5pzSMPgd0etmjQMYI0NdyiPlUwENQU5ZMtbA72uk7dwCA5thnxz7a/Ca2YbiwkfRdWTOvJRPsJqFfAqx+1h42leTDx6nkN20oE0lwVbKoxqxfcgAwJQ4IIrPmGyu9zD88hERAkbdXYL
+Content-Type: multipart/alternative;
+	boundary="_000_LV5PR01MB994170286B6191809923448D1595102LV5PR01MB994170_"
+MIME-Version: 1.0
+
+--_000_LV5PR01MB994170286B6191809923448D1595102LV5PR01MB994170_
+Content-Type: text/plain; charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+From: John Bates
+Sent: Wednesday, June 3, 2026 4:12 PM
+To: SAIS DC Registrar Office <sais.dc.registrar@jhu.edu<mailto:sais.dc.regi=
+strar@jhu.edu>>
+Subject: Fall Registration for SAIS-DC Monday June 15
+
+Fall Registration for Incoming Doctoral, Dual-Degree MAIR & MIPP Students
+
+Fall 2026 Registration for incoming DC students is coming up!
+Students can review available classes and will register through the Student=
+ Information System (SIS<https://sis.jhu.edu/sswf/>).  When you log in, ple=
+ase make sure to review your student information and to add an emergency co=
+ntact to your record.  You will not be able to register until we have that =
+information.  Also make sure to add a local DC address when you have it.
+All courses have enrollment limits and seats are filled on a first-come, fi=
+rst-served basis.
+SAIS DC uses a two-phase registration process to allow students to prioriti=
+ze their preferred courses. To maximize your chances of getting into your p=
+referred courses, you should be ready to register as soon as each registrat=
+ion phase opens.
+
+  *   Starting at 9AM DC time on Monday June 15, new Doctoral, Dual-Degree =
+MAIR, and MIPP students can register up to 8 credits.
+  *   Starting at 9AM DC time on Wednesday June 17, students can register u=
+p to 16 credits.
+*NOTE: All incoming MAIR students are automatically enrolled in the SAIS Se=
+minar: World in Transition, which meets Monday mornings.  Students will be =
+unable to enroll in other Monday morning classes, and will be limited to ad=
+ding 4 additional credits on June 17.
+Students will be able to make registration changes in SIS through the end o=
+f the add/drop period<https://livejohnshopkins.sharepoint.com/:b:/r/sites/S=
+AISInsider2/Shared%20Documents/Students/DC/DC-Registration%20and%20Records/=
+2526AY%20Academic%20Calendar.pdf?csf=3D1&web=3D1&e=3D6f20a1&xsdata=3DMDV8MD=
+J8anlvdW5nczFAamh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0Z=
+jQzOGIxZTY0NzNiODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTI1MjcxfFVua25v=
+d258VFdGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01=
+DSXNJbEFpT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&sdata=
+=3DYjhQYm9ZcGdldFFCa2lFZk90cUFBS1VUZmhCa1ZsZWtndmlpT1hjc3VzMD0%3d> at the b=
+eginning of the fall semester.
+More detailed information on the registration process, course status, waitl=
+ists, and other matters can be found on the on the SAIS Registration and Re=
+cords portal page<https://livejohnshopkins.sharepoint.com/sites/SAISInsider=
+2/SitePages/DC-Registration-and-Records.aspx?xsdata=3DMDV8MDJ8anlvdW5nczFAa=
+mh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGIxZTY0NzNi=
+ODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTQzNDQ1fFVua25vd258VFdGcGJHWnN=
+iM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lKWG=
+FXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&sdata=3DMDhjY0NwdUV4=
+eFFNS05CV01ibTY3Mnk3Uy8rNytPcThhRWtCWkp4VUhGMD0%3d>.  Please review this in=
+ advance of registration day.
+Refer to the Language Studies portal page<https://livejohnshopkins.sharepoi=
+nt.com/sites/SAISInsider2/SitePages/DC-Languages.aspx?xsdata=3DMDV8MDJ8anlv=
+dW5nczFAamh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGI=
+xZTY0NzNiODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTU2Nzk3fFVua25vd258VF=
+dGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJb=
+EFpT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&sdata=3DNGU=
+vR1dKUzBYVmlpdHpxVnNKRW9Yeit6NHFkdUtoNytRNVdTK2hpNnBWMD0%3d> for informatio=
+n on available languages, placement dates, and eligibility.
+Registration for professional skills courses<https://livejohnshopkins.share=
+point.com/sites/SAISInsider2/SitePages/DC-Capstones,-Professional-Skills-Co=
+urses.aspx?xsdata=3DMDV8MDJ8anlvdW5nczFAamh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWF=
+hODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGIxZTY0NzNiODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MT=
+YxODgyNzkzMTY4MDYzfFVua25vd258VFdGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV=
+1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0ls=
+ZFVJam95ZlE9PXwwfHx8&sdata=3DTklWcy83QzdJcWhLdFhmUkFKeDNkYUtNSXN1KzhEazZUMl=
+BKLytsUFc2TT0%3d> will happen closer to the start of the fall semester.
+
+Have a great summer and we will see you in August!
+SAIS Registrar=92s Office
+
+--_000_LV5PR01MB994170286B6191809923448D1595102LV5PR01MB994170_
+Content-Type: text/html; charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+<html xmlns:v=3D"urn:schemas-microsoft-com:vml" xmlns:o=3D"urn:schemas-micr=
+osoft-com:office:office" xmlns:w=3D"urn:schemas-microsoft-com:office:word" =
+xmlns:m=3D"http://schemas.microsoft.com/office/2004/12/omml" xmlns=3D"http:=
+//www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DWindows-1=
+252">
+<meta name=3D"Generator" content=3D"Microsoft Word 15 (filtered medium)">
+<style><!--
+/* Font Definitions */
+@font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+/* Style Definitions */
+p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	line-height:105%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+a:link, span.MsoHyperlink
+	{mso-style-priority:99;
+	color:#0563C1;
+	text-decoration:underline;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{mso-style-priority:34;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParag=
+raphCxSpFirst
+	{mso-style-priority:34;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListPar=
+agraphCxSpMiddle
+	{mso-style-priority:34;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagra=
+phCxSpLast
+	{mso-style-priority:34;
+	mso-style-type:export-only;
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	mso-add-space:auto;
+	line-height:105%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+span.MsoSmartlink
+	{mso-style-priority:99;
+	color:blue;
+	background:#F3F2F1;
+	text-decoration:underline;}
+.MsoChpDefault
+	{mso-style-type:export-only;
+	font-size:10.0pt;
+	mso-ligatures:none;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+/* List Definitions */
+@list l0
+	{mso-list-id:269433133;
+	mso-list-template-ids:1200516120;}
+@list l0:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:1.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:1.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:2.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:2.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:3.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:3.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:4.0in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l0:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:4.5in;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	mso-ansi-font-size:10.0pt;
+	font-family:Symbol;}
+@list l1
+	{mso-list-id:1310405095;
+	mso-list-type:hybrid;
+	mso-list-template-ids:1098679390 67698689 67698691 67698693 67698689 67698=
+691 67698693 67698689 67698691 67698693;}
+@list l1:level1
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l1:level2
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l1:level3
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
+@list l1:level4
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l1:level5
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l1:level6
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
+@list l1:level7
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0B7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Symbol;}
+@list l1:level8
+	{mso-level-number-format:bullet;
+	mso-level-text:o;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:"Courier New";}
+@list l1:level9
+	{mso-level-number-format:bullet;
+	mso-level-text:\F0A7;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-.25in;
+	font-family:Wingdings;}
+ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+--></style><!--[if gte mso 9]><xml>
+<o:shapedefaults v:ext=3D"edit" spidmax=3D"1026" />
+</xml><![endif]--><!--[if gte mso 9]><xml>
+<o:shapelayout v:ext=3D"edit">
+<o:idmap v:ext=3D"edit" data=3D"1" />
+</o:shapelayout></xml><![endif]-->
+</head>
+<body lang=3D"EN-US" link=3D"#0563C1" vlink=3D"#954F72" style=3D"word-wrap:=
+break-word">
+<div class=3D"WordSection1">
+<div>
+<div style=3D"border:none;border-top:solid #E1E1E1 1.0pt;padding:3.0pt 0in =
+0in 0in">
+<p class=3D"MsoNormal" style=3D"margin-bottom:0in;line-height:normal"><b>Fr=
+om:</b> John Bates
+<br>
+<b>Sent:</b> Wednesday, June 3, 2026 4:12 PM<br>
+<b>To:</b> SAIS DC Registrar Office &lt;<a href=3D"mailto:sais.dc.registrar=
+@jhu.edu">sais.dc.registrar@jhu.edu</a>&gt;<br>
+<b>Subject:</b> Fall Registration for SAIS-DC Monday June 15<o:p></o:p></p>
+</div>
+</div>
+<p class=3D"MsoNormal"><o:p>&nbsp;</o:p></p>
+<p class=3D"MsoNormal" align=3D"center" style=3D"text-align:center"><a name=
+=3D"_Hlk199937670"><b><span style=3D"font-size:14.0pt;line-height:105%">Fal=
+l Registration for Incoming Doctoral, Dual-Degree MAIR &amp; MIPP Students<=
+o:p></o:p></span></b></a></p>
+<p class=3D"MsoNormal" align=3D"center" style=3D"text-align:center"><span s=
+tyle=3D"mso-bookmark:_Hlk199937670"><b><span style=3D"font-size:14.0pt;line=
+-height:105%"><o:p>&nbsp;</o:p></span></b></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Fall 2026=
+ Registration for incoming DC students is coming up!<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Students =
+can review available classes and will register through the
+</span><a href=3D"https://sis.jhu.edu/sswf/"><span style=3D"mso-bookmark:_H=
+lk199937670">Student Information System (SIS</span><span style=3D"mso-bookm=
+ark:_Hlk199937670"></span></a><span style=3D"mso-bookmark:_Hlk199937670">).=
+&nbsp;
+<u>When you log in, please make sure to review your student information and=
+ to add an emergency contact to your record.&nbsp; You will not be able to =
+register until we have that information.</u>&nbsp; Also make sure to add a =
+local DC address when you have it.&nbsp;
+<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">All cours=
+es have enrollment limits and seats are filled on a first-come, first-serve=
+d basis.<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">SAIS DC u=
+ses a two-phase registration process to allow students to prioritize their =
+preferred courses. To maximize your chances of getting into your preferred =
+courses, you should be ready to register
+<u>as soon as each registration phase opens.</u> <o:p></o:p></span></p>
+<ul style=3D"margin-top:0in" type=3D"disc">
+<li class=3D"MsoListParagraphCxSpFirst" style=3D"margin-left:0in;mso-add-sp=
+ace:auto;mso-list:l1 level1 lfo3">
+<span style=3D"mso-bookmark:_Hlk199937670">Starting at <b>9AM DC time on Mo=
+nday June 15</b>, new Doctoral, Dual-Degree MAIR, and MIPP students<b>
+</b>can register up to 8 credits. <o:p></o:p></span></li><li class=3D"MsoLi=
+stParagraphCxSpLast" style=3D"margin-left:0in;mso-add-space:auto;mso-list:l=
+1 level1 lfo3">
+<span style=3D"mso-bookmark:_Hlk199937670">Starting at <b>9AM DC time on We=
+dnesday June 17</b>, students can register up to 16 credits.
+<o:p></o:p></span></li></ul>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670"><b>*NOTE:=
+ All incoming MAIR students are automatically enrolled in the
+<u>SAIS Seminar: World in Transition</u>, which meets Monday mornings.&nbsp=
+; Students will be unable to enroll in other Monday morning classes<a name=
+=3D"_Hlk199937541">, and will be limited to adding 4 additional credits on =
+June 17.</a><o:p></o:p></b></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Students =
+will be able to make registration changes in SIS through the
+</span><a href=3D"https://livejohnshopkins.sharepoint.com/:b:/r/sites/SAISI=
+nsider2/Shared%20Documents/Students/DC/DC-Registration%20and%20Records/2526=
+AY%20Academic%20Calendar.pdf?csf=3D1&amp;web=3D1&amp;e=3D6f20a1&amp;xsdata=
+=3DMDV8MDJ8anlvdW5nczFAamh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAy=
+OXw5ZmE0ZjQzOGIxZTY0NzNiODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTI1Mjc=
+xfFVua25vd258VFdGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMak=
+F1TURBd01DSXNJbEFpT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwf=
+Hx8&amp;sdata=3DYjhQYm9ZcGdldFFCa2lFZk90cUFBS1VUZmhCa1ZsZWtndmlpT1hjc3VzMD0=
+%3d" originalsrc=3D"https://livejohnshopkins.sharepoint.com/:b:/r/sites/SAI=
+SInsider2/Shared%20Documents/Students/DC/DC-Registration%20and%20Records/25=
+26AY%20Academic%20Calendar.pdf?csf=3D1&amp;web=3D1&amp;e=3D6f20a1"><span st=
+yle=3D"mso-bookmark:_Hlk199937670"><span class=3D"MsoSmartlink">end
+ of the add/drop period</span></span><span style=3D"mso-bookmark:_Hlk199937=
+670"></span></a><span style=3D"mso-bookmark:_Hlk199937670"> at the beginnin=
+g of the fall semester.
+<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">More deta=
+iled information on the registration process, course status, waitlists, and=
+ other matters can be found on the on the
+</span><a href=3D"https://livejohnshopkins.sharepoint.com/sites/SAISInsider=
+2/SitePages/DC-Registration-and-Records.aspx?xsdata=3DMDV8MDJ8anlvdW5nczFAa=
+mh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGIxZTY0NzNi=
+ODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTQzNDQ1fFVua25vd258VFdGcGJHWnN=
+iM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lKWG=
+FXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&amp;sdata=3DMDhjY0Nw=
+dUV4eFFNS05CV01ibTY3Mnk3Uy8rNytPcThhRWtCWkp4VUhGMD0%3d" originalsrc=3D"http=
+s://livejohnshopkins.sharepoint.com/sites/SAISInsider2/SitePages/DC-Registr=
+ation-and-Records.aspx"><span style=3D"mso-bookmark:_Hlk199937670">SAIS
+ Registration and Records portal page</span><span style=3D"mso-bookmark:_Hl=
+k199937670"></span></a><span style=3D"mso-bookmark:_Hlk199937670">.&nbsp;
+<a name=3D"_Hlk136429309">Please review this in advance of registration day=
+.<o:p></o:p></a></span></p>
+<span style=3D"mso-bookmark:_Hlk136429309"></span>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Refer to =
+the </span>
+<a href=3D"https://livejohnshopkins.sharepoint.com/sites/SAISInsider2/SiteP=
+ages/DC-Languages.aspx?xsdata=3DMDV8MDJ8anlvdW5nczFAamh1LmVkdXwyNTI5MDZiYjk=
+wMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGIxZTY0NzNiODAzZjg2ZjhhZWRmMGRlY3=
+wwfDB8NjM5MTYxODgyNzkzMTU2Nzk3fFVua25vd258VFdGcGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY=
+0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEFpT2lKWGFXNHpNaUlzSWtGT0lqb2lU=
+V0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&amp;sdata=3DNGUvR1dKUzBYVmlpdHpxVnNKRW9Yei=
+t6NHFkdUtoNytRNVdTK2hpNnBWMD0%3d" originalsrc=3D"https://livejohnshopkins.s=
+harepoint.com/sites/SAISInsider2/SitePages/DC-Languages.aspx"><span style=
+=3D"mso-bookmark:_Hlk199937670">Language
+ Studies portal page</span><span style=3D"mso-bookmark:_Hlk199937670"></spa=
+n></a><span style=3D"mso-bookmark:_Hlk199937670"> for information on availa=
+ble languages, placement dates, and eligibility.
+<b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;=
+&nbsp;&nbsp;&nbsp; <o:p></o:p></b></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Registrat=
+ion for </span>
+<a href=3D"https://livejohnshopkins.sharepoint.com/sites/SAISInsider2/SiteP=
+ages/DC-Capstones,-Professional-Skills-Courses.aspx?xsdata=3DMDV8MDJ8anlvdW=
+5nczFAamh1LmVkdXwyNTI5MDZiYjkwMjM0NDU0ZWFhODA4ZGVjMjU4OTAyOXw5ZmE0ZjQzOGIxZ=
+TY0NzNiODAzZjg2ZjhhZWRmMGRlY3wwfDB8NjM5MTYxODgyNzkzMTY4MDYzfFVua25vd258VFdG=
+cGJHWnNiM2Q4ZXlKRmJYQjBlVTFoY0draU9uUnlkV1VzSWxZaU9pSXdMakF1TURBd01DSXNJbEF=
+pT2lKWGFXNHpNaUlzSWtGT0lqb2lUV0ZwYkNJc0lsZFVJam95ZlE9PXwwfHx8&amp;sdata=3DT=
+klWcy83QzdJcWhLdFhmUkFKeDNkYUtNSXN1KzhEazZUMlBKLytsUFc2TT0%3d" originalsrc=
+=3D"https://livejohnshopkins.sharepoint.com/sites/SAISInsider2/SitePages/DC=
+-Capstones,-Professional-Skills-Courses.aspx"><span style=3D"mso-bookmark:_=
+Hlk199937670">professional
+ skills courses</span><span style=3D"mso-bookmark:_Hlk199937670"></span></a=
+><span style=3D"mso-bookmark:_Hlk199937670"> will happen closer to the star=
+t of the fall semester.<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670"><b><u><o:=
+p><span style=3D"text-decoration:none">&nbsp;</span></o:p></u></b></span></=
+p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">Have a gr=
+eat summer and we will see you in August!<o:p></o:p></span></p>
+<p class=3D"MsoNormal"><span style=3D"mso-bookmark:_Hlk199937670">SAIS Regi=
+strar=92s Office</span><o:p></o:p></p>
+</div>
+</body>
+</html>
+
+--_000_LV5PR01MB994170286B6191809923448D1595102LV5PR01MB994170_--
